@@ -128,9 +128,12 @@ body {
   width: 18rem; 
   display: flex;
   flex-direction: column;
-  background-color: transparent; 
-  color: #ffffff;
+  background-color: #000000;
+  color: #111111;
   font-family: inherit;
+  border-radius: 1.4rem;
+  padding: 1rem;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.18);
 }
 
 .poster-wrapper {
@@ -178,7 +181,7 @@ body {
 
 .movie-card-date {
   font-size: 1.2rem;
-  color: #8c909e;
+  color: #4b5563;
   margin: 0 0 0.8rem 0;
 }
 
