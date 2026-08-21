@@ -12,7 +12,7 @@ export default function MovieCard({ movie }) {
         <p className="movie-card-rating">★ {movie.rating}</p>
         <p className="movie-card-date">Released: {movie.releaseDate}</p>
         
-        <Link className="details-button">
+        <Link  to={`/details/${movie.id}`} className="details-button">
           View Details
         </Link>
       </div>
