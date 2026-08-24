@@ -11,9 +11,11 @@ function Details() {
 
   return (
     <div className="details">
-      <img src={movie.image} alt={movie.title} />
-      <h1>{movie.title}</h1>
-      <h2>{movie.description}</h2>
+      <img className="details-image" src={movie.image} alt={movie.title} />
+      <div className="details-content">
+        <h1 className="movie-title">{movie.title}</h1>
+        <h2 className="movie-description">{movie.description}</h2>
+      </div>
     </div>
   )
 }
