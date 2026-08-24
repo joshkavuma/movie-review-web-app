@@ -1,6 +1,6 @@
 import { Link } from 'react-router-dom'
 
-function Navbar() {
+function Navbar({setIsSignUp}) {
   return (
     <nav className="navbar">
       <div className="navbar-logo">
@@ -19,8 +19,8 @@ function Navbar() {
       </div>
 
       <div className='Auth-buttons'>
-        <button className='login-button'>Login</button>
-        <button className='signup-button'>Sign Up</button>
+        <Link onClick={() => setIsSignUp(false)} to="/Auth" className='login-button'>Login</Link>
+        <Link onClick={() => setIsSignUp(true)} to="/Auth" className='signup-button'>SignUp</Link>
       </div>
     </nav>
   )
