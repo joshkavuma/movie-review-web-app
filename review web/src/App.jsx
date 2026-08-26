@@ -1,4 +1,5 @@
 import Movies from './Pages/Movies'
+import { AuthProvider } from './context/AuthContext'
 import Shows from './Pages/Shows'
 import Details from './Pages/details'
 import Auth from './Pages/Auth'
@@ -11,6 +12,7 @@ function App() {
   const [ isSignUp, setIsSignUp ] = useState(false)
 
   return (
+    <AuthProvider>
     <BrowserRouter>
       <div className="review-web">
         <Navbar setIsSignUp={setIsSignUp}/>
@@ -22,6 +24,7 @@ function App() {
         </Routes>
       </div>
     </BrowserRouter>
+    </AuthProvider>
   )
 }
 
