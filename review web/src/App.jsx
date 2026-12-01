@@ -19,6 +19,7 @@ function App() {
         <Routes>
           <Route path="/" element={<Movies />} />
           <Route path="/shows" element={<Shows />} />
+          <Route path="/shows/details/:id" element={<Details type="show" />} />
           <Route path="/details/:id" element={<Details />} />
           <Route path="/Auth" element={<Auth isSignUp={isSignUp} />} />
         </Routes>
@@ -29,4 +30,3 @@ function App() {
 }
 
 export default App
-
